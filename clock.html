@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Neuphorism Wall Clock</title>
+    <link href="clock.css" rel="stylesheet" />
+    <script src="clock.js" defer></script>
+  </head>
+  <body>
+    <div class="clock">
+      <!-- Numbers -->
+      <div class="number num1">1</div>
+      <div class="number num2">2</div>
+      <div class="number num3">3</div>
+      <div class="number num4">4</div>
+      <div class="number num5">5</div>
+      <div class="number num6">6</div>
+      <div class="number num7">7</div>
+      <div class="number num8">8</div>
+      <div class="number num9">9</div>
+      <div class="number num10">10</div>
+      <div class="number num11">11</div>
+      <div class="number num12">12</div>
+
+      <!-- Hands -->
+      <div class="hand hour" id="hour"></div>
+      <div class="hand minute" id="minute"></div>
+      <div class="hand second" id="second"></div>
+      <div class="center-dot"></div>
+    </div>
+
+    <p id="digital">00:00:00</p>
+
+    <!-- Tick sound -->
+    <audio id="tick-sound" src="tick.mp3"></audio>
+  </body>
+</html>
